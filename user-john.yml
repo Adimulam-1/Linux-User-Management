@@ -1,0 +1,9 @@
+---
+ - name: create ansible user playbook
+   hosts: all
+   become: yes
+
+   tasks: 
+    - name: create a user 
+      name: john
+      state: present       
